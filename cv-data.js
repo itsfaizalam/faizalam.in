@@ -133,7 +133,7 @@
       },
       {
         name: 'Shrisa Clothing',
-        url: 'https://shrisaclothing.com',
+        url: 'https://shrisa.in/',
         description: 'E-commerce clothing store built and customized with Shopify.',
         tech: 'Shopify'
       },
