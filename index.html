@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faiz Alam — Senior WordPress Developer | PHP &amp; WooCommerce Specialist</title>
+  <meta name="description" content="Portfolio of Faiz Alam (faizalam.in) — Senior WordPress Developer, PHP Developer, and WooCommerce Specialist with 7+ years of experience in custom themes, plugins, e-commerce, technical SEO, and cloud infrastructure.">
+  <meta name="keywords" content="Faiz Alam, faizalam.in, Senior WordPress Developer, PHP Developer, WooCommerce Specialist, Shopify Developer, Kolkata, Web Developer">
+  <meta name="author" content="Faiz Alam">
+  <meta name="theme-color" content="#0f172a">
+
+  <link rel="canonical" href="https://faizalam.in/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261129">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://faizalam.in/">
+  <meta property="og:title" content="Faiz Alam — Senior WordPress Developer &amp; WooCommerce Specialist">
+  <meta property="og:description" content="7+ years building custom WordPress themes, plugins, WooCommerce &amp; Shopify stores, API integrations, and cloud-hosted web applications.">
+  <meta property="og:image" content="https://faizalam.in/faiz-photo.jpg">
+  <meta property="og:site_name" content="faizalam.in">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Faiz Alam — Senior WordPress Developer &amp; WooCommerce Specialist">
+  <meta name="twitter:description" content="Senior WordPress, PHP, and WooCommerce Developer based in Kolkata, India.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=20261129-4">
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Faiz Alam",
+      "url": "https://faizalam.in",
+      "image": "https://faizalam.in/faiz-photo.jpg",
+      "email": "mailto:alam.faiz3@gmail.com",
+      "telephone": "+91-9883221029",
+      "jobTitle": "Senior WordPress Developer",
+      "description": "Senior WordPress Developer, PHP Developer, and WooCommerce Specialist with 7+ years of experience.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kolkata",
+        "addressRegion": "West Bengal",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/itsfaizalam/",
+        "https://github.com/itsfaizalam"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Faiz Alam Home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span class="brand-text">faizalam<span class="brand-accent">.in</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Portfolio</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Kolkata, West Bengal, India &bull; Open to Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="text-gradient">Faiz Alam</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Senior WordPress Developer &bull; PHP Developer &bull; WooCommerce Specialist
+          </p>
+          <p class="hero-description">
+            Web developer with <strong>7+ years of experience</strong> crafting custom WordPress themes and plugins, high-converting WooCommerce &amp; Shopify stores, third-party API integrations, technical SEO, and cloud-hosted infrastructure.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Let’s Work Together
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="download-cv-pdf" data-cv-download="pdf">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              ATS CV (.pdf)
+            </button>
+            <button type="button" class="btn btn-secondary" id="download-cv-doc" data-cv-download="docx">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="12" y1="18" x2="12" y2="12"></line>
+                <polyline points="9 15 12 18 15 15"></polyline>
+              </svg>
+              ATS CV (.docx)
+            </button>
+            <a href="#projects" class="btn btn-ghost">View Portfolio</a>
+          </div>
+
+          <div class="social-row" aria-label="Social and contact links">
+            <a href="https://github.com/itsfaizalam" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/itsfaizalam/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="mailto:alam.faiz3@gmail.com" class="social-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              alam.faiz3@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Profile overview">
+          <div class="profile-badge-row">
+            <img
+              src="https://faizalam.in/faiz-photo.jpg"
+              alt="Faiz Alam — Senior WordPress Developer"
+              class="profile-photo"
+              width="60"
+              height="60"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+            >
+            <div class="avatar-monogram" style="display: none;" aria-hidden="true">FA</div>
+            <div>
+              <p class="card-name">Faiz Alam</p>
+              <p class="card-domain">faizalam.in</p>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-value">7+ Yrs</span>
+              <span class="stat-label">Web &amp; WordPress Dev</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">E-Com</span>
+              <span class="stat-label">WooCommerce &amp; Shopify</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Cloud</span>
+              <span class="stat-label">AWS, GCP, Docker &amp; Nginx</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">MCA</span>
+              <span class="stat-label">Pursuing (Chandigarh Univ.)</span>
+            </div>
+          </div>
+
+          <div class="focus-box">
+            <p class="focus-heading">Core Focus Areas</p>
+            <ul class="focus-list">
+              <li>Custom WordPress Themes, Plugins &amp; REST APIs</li>
+              <li>Payment Gateways, Migrations &amp; Speed Optimization</li>
+              <li>Ubuntu, Docker Compose &amp; Cloudflare Infrastructure</li>
+              <li>AI-Assisted Coding &amp; Full-Stack Prototyping</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & What I Do -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Building reliable, fast &amp; scalable web experiences</h2>
+          <p class="section-lead">
+            With over 7 years of hands-on experience across agency, freelance, and enterprise environments, I bridge clean backend PHP architecture with practical front-end execution, technical SEO, and Linux cloud operations.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Custom WordPress Engineering</h3>
+            <p>Tailored themes, child themes, and custom plugins using hooks, actions, filters, custom post types, taxonomies, and WordPress REST API integrations.</p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </div>
+            <h3>E-Commerce &amp; Integrations</h3>
+            <p>End-to-end WooCommerce, Shopify, and OpenCart solutions featuring custom checkouts, payment gateway integrations, authentication services, and third-party APIs.</p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3>Performance, Migration &amp; SEO</h3>
+            <p>Zero-downtime site migrations, core/plugin troubleshooting, database optimization, technical &amp; on-page SEO, and Google Analytics insights.</p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Cloud, DevOps &amp; AI Workflows</h3>
+            <p>Ubuntu Linux administration, Docker &amp; Docker Compose, Nginx, AWS, GCP, and Cloudflare alongside AI-assisted debugging, refactoring, and rapid prototyping.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">Technical Stack</span>
+            <h2 class="section-title">Core Skills &amp; Tools</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="wp-web" role="tab" aria-selected="false">WordPress &amp; Web</button>
+            <button type="button" class="filter-tab" data-filter="ecom-data" role="tab" aria-selected="false">E-Commerce &amp; Backend</button>
+            <button type="button" class="filter-tab" data-filter="cloud-ai" role="tab" aria-selected="false">Cloud, AI &amp; Design</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal" data-category="wp-web">
+            <div class="skill-card-head">
+              <h3>WordPress</h3>
+              <span class="skill-badge">Primary</span>
+            </div>
+            <div class="tag-list">
+              <span class="tag">WordPress Core</span>
+              <span class="tag">Custom Themes</span>
+              <span class="tag">Custom Plugins</span>
+              <span class="tag">Child Themes</span>
+              <span class="tag">Hooks, Actions &amp; Filters</span>
+              <span class="tag">Custom Post Types</span>
+              <span class="tag">Taxonomies</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Migration &amp; Maintenance</span>
+              <span class="tag">Performance Optimization</span>
+              <span class="tag">Elementor</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="wp-web">
+            <div class="skill-card-head">
+              <h3>Programming &amp; Frontend</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag">PHP</span>
+              <span class="tag">Core PHP</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">React.js (Learning)</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="ecom-data">
+            <div class="skill-card-head">
+              <h3>E-Commerce</h3>
+              <span class="skill-badge">Specialist</span>
+            </div>
+            <div class="tag-list">
+              <span class="tag">WooCommerce</span>
+              <span class="tag">Shopify</span>
+              <span class="tag">OpenCart</span>
+              <span class="tag">Payment Gateways</span>
+              <span class="tag">Product &amp; Category Mgmt</span>
+              <span class="tag">Checkout Customization</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="ecom-data">
+            <div class="skill-card-head">
+              <h3>Backend &amp; Databases</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag">MySQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Microsoft SQL Server</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">REST API Integration</span>
+              <span class="tag">Node.js &amp; Express.js</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="cloud-ai">
+            <div class="skill-card-head">
+              <h3>Cloud &amp; DevOps</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Ubuntu Linux</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Google Cloud Platform</span>
+              <span class="tag">Cloudflare</span>
+              <span class="tag">Ansible (Basic)</span>
+              <span class="tag">Git &amp; GitHub</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="cloud-ai">
+            <div class="skill-card-head">
+              <h3>AI-Assisted Development</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag">ChatGPT</span>
+              <span class="tag">Claude</span>
+              <span class="tag">Google Antigravity</span>
+              <span class="tag">GitHub Copilot</span>
+              <span class="tag">Cursor</span>
+              <span class="tag">AI Debugging &amp; Refactoring</span>
+              <span class="tag">Rapid Prototyping</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="cloud-ai">
+            <div class="skill-card-head">
+              <h3>SEO &amp; Design</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Technical SEO</span>
+              <span class="tag">On-Page SEO</span>
+              <span class="tag">Google Analytics</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Adobe Photoshop</span>
+              <span class="tag">Adobe XD</span>
+              <span class="tag">Adobe Illustrator</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal" data-category="cloud-ai">
+            <div class="skill-card-head">
+              <h3>Other Tools</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Adobe Premiere Pro</span>
+              <span class="tag">PowerDirector</span>
+              <span class="tag">Microsoft Word</span>
+              <span class="tag">Microsoft Excel</span>
+              <span class="tag">PowerPoint</span>
+              <span class="tag">MS Access</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-lead">
+            A track record spanning agency product delivery, freelance e-commerce consulting, international retail analytics, and foundational IT support.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Idea Usher -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Web Developer</h3>
+                  <p class="company">Idea Usher &bull; Remote</p>
+                </div>
+                <span class="period-badge">September 2019 – Present</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed and maintained responsive WordPress websites using PHP, HTML, CSS, JavaScript, and jQuery.</li>
+                <li>Designed and built custom WordPress themes, child themes, plugins, custom post types, taxonomies, and dynamic content workflows via hooks, actions, and filters.</li>
+                <li>Built and maintained WooCommerce and Shopify e-commerce platforms, including product/category setup, payment gateways, authentication services, and third-party API integrations.</li>
+                <li>Resolved plugin conflicts, database errors, and performance bottlenecks; executed core, theme, and plugin upgrades while preserving data integrity.</li>
+                <li>Managed website migrations, hosting transitions, technical/on-page SEO, and Google Analytics reviews.</li>
+                <li>Created and managed cloud instances on Google Cloud Platform and AWS, supporting application hosting and troubleshooting.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- SPAR International -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Space Management Analyst</h3>
+                  <p class="company">SPAR International &bull; Riyadh, Saudi Arabia</p>
+                </div>
+                <span class="period-badge">Apr 2018 – May 2019</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Maintained accurate records of available retail spaces and supported efficient store space allocation.</li>
+                <li>Designed planograms for supermarket, mid-size, and hypermarket branches.</li>
+                <li>Supported retail space planning operations for Al-Sadhan and SPAR International markets across Saudi Arabia.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Freelance Web Developer -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Freelance Web Developer (WordPress &amp; Shopify)</h3>
+                  <p class="company">Independent / Remote</p>
+                </div>
+                <span class="period-badge">Feb 2016 – Mar 2018</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Delivered business websites and e-commerce platforms powered by WordPress, WooCommerce, and Shopify.</li>
+                <li>Customized themes, plugins, payment gateways, and third-party service integrations tailored to client requirements.</li>
+                <li>Resolved plugin conflicts, website errors, and provided ongoing technical maintenance and client support.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Earlier Experience Group (Collapsible for clean layout) -->
+          <div class="earlier-roles" id="earlier-roles" hidden>
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Technical Support</h3>
+                    <p class="company">Sparkware Travel</p>
+                  </div>
+                  <span class="period-badge">Mar 2015 – Jan 2016</span>
+                </div>
+                <ul class="bullet-list">
+                  <li>Provided technical support for client flight, train, and hotel booking platforms.</li>
+                  <li>Assisted with website development and troubleshooting.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Technical Support</h3>
+                    <p class="company">Maven Infotech</p>
+                  </div>
+                  <span class="period-badge">Feb 2014 – Jan 2015</span>
+                </div>
+                <ul class="bullet-list">
+                  <li>Resolved user-reported technical issues and assisted in preparing technical support resources and documentation.</li>
+                  <li>Handled escalated issues and coordinated resolutions with IT teams.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Hardware &amp; Network Engineer</h3>
+                    <p class="company">ACC Infotech</p>
+                  </div>
+                  <span class="period-badge">Jul 2013 – Jan 2014</span>
+                </div>
+                <ul class="bullet-list">
+                  <li>Troubleshot computer hardware and network connectivity issues for clients.</li>
+                  <li>Installed operating systems, configured software, and assembled desktop computers.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="timeline-toggle-wrap reveal">
+          <button type="button" class="btn btn-secondary" id="toggle-earlier-roles" aria-expanded="false" aria-controls="earlier-roles">
+            Show Earlier Roles (2013 – 2016)
+          </button>
+          <button type="button" class="btn btn-secondary" data-cv-download="pdf">
+            Download ATS CV (.pdf)
+          </button>
+          <button type="button" class="btn btn-secondary" data-cv-download="docx">
+            Download ATS CV (.docx)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Websites & Personal Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title">Portfolio Websites &amp; Projects</h2>
+          <p class="section-lead">
+            Live websites I have worked on as part of my portfolio, alongside full-stack, cloud infrastructure, and AI-assisted development initiatives.
+          </p>
+        </div>
+
+        <h3 class="portfolio-subheading reveal">Live Portfolio Websites</h3>
+        <div class="portfolio-grid">
+          <a href="https://ideausher.com" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">ideausher.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>Idea Usher</h4>
+            <p class="portfolio-meta">Set up and configured on a Google Cloud (GCP) instance.</p>
+            <div class="portfolio-badges">
+              <span class="portfolio-badge">WordPress</span>
+              <span class="portfolio-badge">Google Cloud</span>
+              <span class="portfolio-badge">Cloudflare</span>
+            </div>
+          </a>
+
+          <a href="https://intellivon.com/" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">intellivon.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>Intellivon</h4>
+            <p class="portfolio-meta">Set up and configured on a Google Cloud (GCP) instance.</p>
+            <div class="portfolio-badges">
+              <span class="portfolio-badge">WordPress</span>
+              <span class="portfolio-badge">Google Cloud</span>
+              <span class="portfolio-badge">Cloudflare</span>
+            </div>
+          </a>
+
+          <a href="https://shrisaclothing.com" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">shrisaclothing.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>Shrisa Clothing</h4>
+            <p class="portfolio-meta">E-commerce clothing store built and customized with Shopify.</p>
+            <span class="portfolio-badge">Shopify</span>
+          </a>
+
+          <a href="https://pgihematology.com" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">pgihematology.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>PGI Hematology</h4>
+            <p class="portfolio-meta">Designed and developed a professional WordPress website for a healthcare organization.</p>
+            <span class="portfolio-badge">WordPress</span>
+          </a>
+
+          <a href="https://powertech4electricals.com/" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">powertech4electricals.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>PowerTech 4 Electricals</h4>
+            <p class="portfolio-meta">Business website built with WordPress.</p>
+            <span class="portfolio-badge">WordPress</span>
+          </a>
+
+          <a href="https://shantamfilter.com/" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">shantamfilter.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>Shantam Filter</h4>
+            <p class="portfolio-meta">Business website built with WordPress.</p>
+            <span class="portfolio-badge">WordPress</span>
+          </a>
+
+          <a href="https://samratforgings.com/" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">samratforgings.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>Samrat Forgings</h4>
+            <p class="portfolio-meta">Business website built with WordPress.</p>
+            <div class="portfolio-badges">
+              <span class="portfolio-badge">WordPress</span>
+            </div>
+          </a>
+
+          <a href="https://mvm2go.com/" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">mvm2go.com</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>MVM2Go</h4>
+            <p class="portfolio-meta">Website built with WordPress.</p>
+            <div class="portfolio-badges">
+              <span class="portfolio-badge">WordPress</span>
+            </div>
+          </a>
+
+          <a href="https://veelive.net/nfts/" target="_blank" rel="noopener noreferrer" class="card portfolio-card reveal">
+            <div class="portfolio-card-top">
+              <span class="portfolio-domain">veelive.net/nfts</span>
+              <span class="portfolio-ext" aria-hidden="true">&#8599;</span>
+            </div>
+            <h4>VeeLive NFTs</h4>
+            <p class="portfolio-meta">Website built with WordPress.</p>
+            <div class="portfolio-badges">
+              <span class="portfolio-badge">WordPress</span>
+            </div>
+          </a>
+        </div>
+
+        <h3 class="portfolio-subheading reveal">Personal Projects &amp; Technical Initiatives</h3>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Full-Stack Application</span>
+              <span class="project-status">In Development</span>
+            </div>
+            <h3>MeraMann — Full-Stack Music Application</h3>
+            <p>
+              Developing a modern music application featuring backend REST APIs, database integration, music metadata management, and local library synchronization.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">Supabase</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Cloud &amp; DevOps</span>
+              <span class="project-status">Active Lab</span>
+            </div>
+            <h3>Self-Hosted Infrastructure &amp; Server Lab</h3>
+            <p>
+              Built and maintained an Ubuntu-based server environment deploying containerized services with Nginx reverse proxy, Cloudflare Tunnel, DNS/SSL management, and basic Ansible automation.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Ubuntu</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">Cloudflare Tunnel</span>
+              <span class="tag">Ansible</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Engineering Productivity</span>
+              <span class="project-status">Daily Workflow</span>
+            </div>
+            <h3>AI-Assisted Development Workflows</h3>
+            <p>
+              Integrating AI coding assistants for rapid prototyping, code refactoring, debugging, and technical problem-solving across PHP, WordPress, and JavaScript stacks.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Google Antigravity</span>
+              <span class="tag">Claude</span>
+              <span class="tag">ChatGPT</span>
+              <span class="tag">Cursor</span>
+              <span class="tag">GitHub Copilot</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Languages -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Background</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="edu-cert-grid">
+          <!-- Education Column -->
+          <div class="card edu-card reveal">
+            <h3 class="subsection-title">Education</h3>
+            <ul class="edu-list">
+              <li>
+                <div class="edu-row">
+                  <strong>Master of Computer Applications (MCA)</strong>
+                  <span class="edu-year">Jul 2026 – Present</span>
+                </div>
+                <p>Chandigarh University, Online &bull; Pursuing</p>
+              </li>
+              <li>
+                <div class="edu-row">
+                  <strong>Bachelor of Computer Applications (BCA)</strong>
+                  <span class="edu-year">Jul 2023 – Jul 2026</span>
+                </div>
+                <p>Amity University, West Bengal &bull; Specialization in Cloud Computing</p>
+              </li>
+              <li>
+                <div class="edu-row">
+                  <strong>Higher Secondary — Science (PCM)</strong>
+                  <span class="edu-year">2009</span>
+                </div>
+                <p>DBSDHS, Saran, Bihar &bull; 67%</p>
+              </li>
+              <li>
+                <div class="edu-row">
+                  <strong>Madhyamik (Class 10)</strong>
+                  <span class="edu-year">2007</span>
+                </div>
+                <p>Bed Narayan High School, Saran, Bihar &bull; 54%</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Certifications Card -->
+          <div class="card edu-card reveal">
+            <h3 class="subsection-title">Certifications</h3>
+            <ul class="cert-list">
+              <li><span>Introduction to Cloud Computing</span> <span class="cert-meta">Simplilearn &bull; Apr 2024</span></li>
+              <li><span>JavaScript for Beginners</span> <span class="cert-meta">Simplilearn &bull; Feb 2024</span></li>
+              <li><span>Basic Mathematics</span> <span class="cert-meta">Amity Online &bull; Sep 2023</span></li>
+              <li><span>Advanced Excel</span> <span class="cert-meta">Amity Online &bull; Sep 2023</span></li>
+              <li><span>Aadhaar Enrolment Center Supervisor</span> <span class="cert-meta">NSEIT &bull; Jul 2017 (71%)</span></li>
+              <li><span>Mountaineering &amp; Trekking Certificate</span> <span class="cert-meta">KV No. 1 Ishapore &bull; 2004</span></li>
+            </ul>
+          </div>
+
+          <!-- Languages & Interests Full-Width Card -->
+          <div class="card edu-card edu-card-wide reveal">
+            <h3 class="subsection-title">Languages &amp; Interests</h3>
+            <div class="meta-split">
+              <div class="meta-block">
+                <p class="meta-label">Languages</p>
+                <p class="meta-text">English (Upper Intermediate) &bull; Hindi (Upper Intermediate) &bull; Urdu (Elementary – Speaking)</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Interests</p>
+                <div class="tag-list">
+                  <span class="tag">Touring &amp; Exploring by Bike</span>
+                  <span class="tag">Learning New Tech Stacks</span>
+                  <span class="tag">Trekking</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-wrapper card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title">Let’s build something great together.</h2>
+            <p class="section-lead">
+              Looking for a reliable Senior WordPress Developer, WooCommerce specialist, or full-stack web partner? Reach out directly via email, phone, or message.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:alam.faiz3@gmail.com" class="contact-value">alam.faiz3@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="alam.faiz3@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">Phone / WhatsApp</span>
+                  <a href="tel:+919883221029" class="contact-value">+91 9883221029</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="+91 9883221029">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Kolkata, West Bengal, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="e.g. Rahul Sharma" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="WordPress / WooCommerce Project Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me briefly about your project, timeline, or role..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send via Email Client
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Faiz Alam &bull; <a href="https://faizalam.in">faizalam.in</a></p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/itsfaizalam/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/itsfaizalam" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="cv-data.js?v=20261129-6"></script>
+  <script src="cv-generator.js?v=20261129-5"></script>
+  <script src="script.js?v=20261129-5"></script>
+</body>
+</html>

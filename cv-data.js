@@ -1,0 +1,203 @@
+(function (global) {
+  'use strict';
+
+  /**
+   * Single structured source of truth for Faiz Alam's ATS-friendly Senior WordPress Developer CV.
+   * Consumed by cv-generator.js for both PDF and DOCX generation.
+   */
+  global.FAIZ_CV_DATA = {
+    fileBaseName: 'Faiz_Alam_Senior_WordPress_Developer_CV',
+    header: {
+      name: 'FAIZ ALAM',
+      headline: 'Senior WordPress Developer | PHP Developer | WooCommerce Specialist',
+      location: 'Kolkata, West Bengal, India',
+      email: 'alam.faiz3@gmail.com',
+      phone: '+91 9883221029',
+      portfolio: 'https://faizalam.in',
+      linkedin: 'https://www.linkedin.com/in/itsfaizalam/',
+      github: 'https://github.com/itsfaizalam'
+    },
+    summary: [
+      'Web Developer with 7+ years of experience specializing in WordPress development, PHP programming, WooCommerce, Shopify, and custom website development. Experienced in developing custom WordPress themes and plugins, dynamic websites, e-commerce solutions, API integrations, website migrations, performance optimization, technical SEO, database management, troubleshooting, and website maintenance.',
+      'Also have hands-on experience with Linux server administration, cloud infrastructure, Docker, Nginx, Cloudflare, and AI-assisted development tools. Currently pursuing an MCA from Chandigarh University.'
+    ],
+    skills: [
+      {
+        category: 'WordPress Development',
+        items:
+          'WordPress, Custom Theme Development, Custom Plugin Development, Child Themes, WordPress Hooks, Actions and Filters, Custom Post Types, Custom Taxonomies, WordPress REST API, Website Migration, Website Maintenance, Performance Optimization, Elementor'
+      },
+      {
+        category: 'Programming',
+        items: 'PHP, Core PHP, HTML5, CSS3, JavaScript, jQuery, Bootstrap, MySQL, React.js (Currently Learning)'
+      },
+      {
+        category: 'E-commerce',
+        items: 'WooCommerce, Shopify, OpenCart, Payment Gateway Integration, Checkout Customization, Product and Category Management'
+      },
+      {
+        category: 'Backend and Databases',
+        items: 'MySQL, MongoDB, Microsoft SQL Server, Supabase, Firebase, REST API Integration, Node.js and Express.js (Project Experience)'
+      },
+      {
+        category: 'Cloud and DevOps',
+        items: 'Ubuntu Linux, Docker, Docker Compose, Nginx, AWS, Google Cloud Platform, Cloudflare, Ansible (Basic), Git and GitHub'
+      },
+      {
+        category: 'AI-Assisted Development',
+        items: 'ChatGPT, Claude, Google Antigravity, GitHub Copilot, Cursor, AI-assisted coding, debugging, refactoring and rapid prototyping'
+      },
+      {
+        category: 'SEO and Analytics',
+        items: 'Technical SEO, On-page SEO, Google Analytics'
+      }
+    ],
+    experience: [
+      {
+        role: 'Web Developer',
+        company: 'Idea Usher',
+        meta: 'Remote | September 2019 - Present',
+        bullets: [
+          'Developed and maintained responsive WordPress websites using PHP, HTML5, CSS3, JavaScript, and jQuery.',
+          'Designed and built custom WordPress themes, child themes, and plugins using hooks, actions, filters, custom post types, and custom taxonomies.',
+          'Developed and maintained WooCommerce-powered e-commerce websites, customizing product catalogs, checkout flows, and store functionality.',
+          'Integrated third-party REST APIs, payment gateways, and authentication services across client web applications.',
+          'Troubleshot WordPress issues, plugin conflicts, and database errors while executing core, theme, and plugin upgrades, website migrations, and hosting transitions.',
+          'Implemented website performance optimization, technical SEO, and on-page SEO improvements informed by Google Analytics reviews.',
+          'Developed and customized Shopify stores, including product listings, category structures, and payment integrations.',
+          'Provisioned and managed cloud instances on Google Cloud Platform and AWS, supporting application hosting and troubleshooting.'
+        ]
+      },
+      {
+        role: 'Space Management Analyst',
+        company: 'SPAR International',
+        meta: 'Riyadh, Saudi Arabia | April 2018 - May 2019',
+        bullets: [
+          'Maintained records of available retail spaces and supported efficient store space allocation.',
+          'Designed planograms for supermarket, mid-size, and hypermarket branches for Al-Sadhan and SPAR International markets.'
+        ]
+      },
+      {
+        role: 'Freelance Web Developer (WordPress & Shopify)',
+        company: 'Independent',
+        meta: 'Remote | February 2016 - March 2018',
+        bullets: [
+          'Developed responsive business websites and e-commerce stores using WordPress, WooCommerce, and Shopify.',
+          'Customized themes, plugins, and website functionality to meet client requirements.',
+          'Integrated payment gateways and third-party services, resolved plugin conflicts, and provided ongoing technical maintenance.'
+        ]
+      },
+      {
+        role: 'Technical Support',
+        company: 'Sparkware Travel',
+        meta: 'March 2015 - January 2016',
+        bullets: [
+          'Provided technical support for client flight, train, and hotel booking platforms and assisted with website development and troubleshooting.'
+        ]
+      },
+      {
+        role: 'Technical Support',
+        company: 'Maven Infotech',
+        meta: 'February 2014 - January 2015',
+        bullets: [
+          'Resolved user-reported technical issues, assisted in preparing technical support documentation, and coordinated escalated issues with IT teams.'
+        ]
+      },
+      {
+        role: 'Hardware & Network Engineer',
+        company: 'ACC Infotech',
+        meta: 'July 2013 - January 2014',
+        bullets: [
+          'Troubleshot computer hardware and network connectivity issues, assembled desktop systems, and installed operating systems and software.'
+        ]
+      }
+    ],
+    portfolioWebsites: [
+      {
+        name: 'Idea Usher',
+        url: 'https://ideausher.com',
+        description: 'Set up and configured on a Google Cloud Platform (GCP) instance with Cloudflare.',
+        tech: 'WordPress, Google Cloud Platform, Cloudflare'
+      },
+      {
+        name: 'Intellivon',
+        url: 'https://intellivon.com/',
+        description: 'Set up and configured on a Google Cloud Platform (GCP) instance with Cloudflare.',
+        tech: 'WordPress, Google Cloud Platform, Cloudflare'
+      },
+      {
+        name: 'PGI Hematology',
+        url: 'https://pgihematology.com',
+        description: "Designed and developed a professional WordPress website for a healthcare organization.",
+        tech: 'WordPress'
+      },
+      {
+        name: 'Shrisa Clothing',
+        url: 'https://shrisaclothing.com',
+        description: 'E-commerce clothing store built and customized with Shopify.',
+        tech: 'Shopify'
+      },
+      {
+        name: 'Samrat Forgings',
+        url: 'https://samratforgings.com',
+        description: 'Business website built with WordPress.',
+        tech: 'WordPress'
+      },
+      {
+        name: 'PowerTech 4 Electricals',
+        url: 'https://powertech4electricals.com/',
+        description: 'Business website built with WordPress.',
+        tech: 'WordPress'
+      },
+      {
+        name: 'Shantam Filter',
+        url: 'https://shantamfilter.com/',
+        description: 'Business website built with WordPress.',
+        tech: 'WordPress'
+      }
+    ],
+    projects: [
+      {
+        title: 'MeraMann - Full-Stack Music Application (Personal Project)',
+        description:
+          'Personal full-stack music application built using React, TypeScript, Node.js, Express, and Supabase, focusing on backend APIs, database integration, music metadata management, and local music library synchronization.'
+      },
+      {
+        title: 'Self-Hosted Infrastructure & Cloud DevOps (Personal / Project-Based Practical Experience)',
+        description:
+          'Personal lab and project-based experience administering Ubuntu Linux servers, deploying self-hosted applications with Docker and Docker Compose, configuring Nginx reverse proxy, Cloudflare Tunnel, DNS and SSL, and applying basic Ansible automation.'
+      },
+      {
+        title: 'AI-Assisted Development (Workflow Experience)',
+        description:
+          'Practical use of ChatGPT, Claude, Google Antigravity, GitHub Copilot, and Cursor for coding assistance, debugging, refactoring, and rapid prototyping.'
+      }
+    ],
+    education: [
+      {
+        degree: 'Master of Computer Applications (MCA) - Pursuing',
+        institution: 'Chandigarh University, Online | July 2026 - Present'
+      },
+      {
+        degree: 'Bachelor of Computer Applications (BCA) - Specialization in Cloud Computing',
+        institution: 'Amity University, West Bengal | July 2023 - July 2026'
+      },
+      {
+        degree: 'Higher Secondary - Science (Physics, Chemistry and Mathematics)',
+        institution: 'DBSDHS, Saran, Bihar | 2009 | 67%'
+      },
+      {
+        degree: 'Madhyamik (Class 10)',
+        institution: 'Bed Narayan High School, Saran, Bihar | 2007 | 54%'
+      }
+    ],
+    certifications: [
+      'Introduction to Cloud Computing - Simplilearn, April 2024',
+      'JavaScript for Beginners - Simplilearn, February 2024',
+      'Basic Mathematics - Amity Online, September 2023',
+      'Advanced Excel - Amity Online, September 2023',
+      'Aadhaar Enrolment Center Supervisor Certification - NSEIT, July 2017'
+    ],
+    languages: 'English - Upper Intermediate | Hindi - Upper Intermediate | Urdu - Elementary (Speaking)'
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
