@@ -9,7 +9,7 @@
     fileBaseName: 'Faiz_Alam_Senior_WordPress_Developer_CV',
     header: {
       name: 'FAIZ ALAM',
-      headline: 'Senior WordPress Developer | PHP Developer | WooCommerce Specialist',
+      headline: 'Senior WordPress & Full-Stack Developer | Cloud & DevOps Enthusiast',
       location: 'Kolkata, West Bengal, India',
       email: 'alam.faiz3@gmail.com',
       phone: '+91 9883221029',
