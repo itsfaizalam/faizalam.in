@@ -154,6 +154,36 @@
         url: 'https://shantamfilter.com/',
         description: 'Business website built with WordPress.',
         tech: 'WordPress'
+      },
+      {
+        name: 'MVM2Go',
+        url: 'https://mvm2go.com/',
+        description: 'Website built with WordPress using a customized theme.',
+        tech: 'WordPress, Customized Theme'
+      },
+      {
+        name: 'YogTrack',
+        url: 'https://yogtrack.com/',
+        description: 'Website built with WordPress.',
+        tech: 'WordPress'
+      },
+      {
+        name: 'MyHormonz',
+        url: 'https://myhormonz.com/',
+        description: 'Website built with WordPress using a customized theme.',
+        tech: 'WordPress, Customized Theme'
+      },
+      {
+        name: 'OneHaven',
+        url: 'https://onehaven.io/',
+        description: 'Website built with WordPress using a customized theme.',
+        tech: 'WordPress, Customized Theme'
+      },
+      {
+        name: 'Kamelion',
+        url: 'https://kamelion.co/',
+        description: 'Website built with WordPress using a customized theme.',
+        tech: 'WordPress, Customized Theme'
       }
     ],
     projects: [
