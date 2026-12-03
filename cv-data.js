@@ -206,11 +206,11 @@
     education: [
       {
         degree: 'Master of Computer Applications (MCA) - Pursuing',
-        institution: 'Chandigarh University, Online | July 2026 - Present'
+        institution: 'Chandigarh University Online | July 2026 - Present'
       },
       {
         degree: 'Bachelor of Computer Applications (BCA) - Specialization in Cloud and Security',
-        institution: 'Amity University, West Bengal | July 2023 - July 2026'
+        institution: 'Amity University Online, West Bengal | July 2023 - July 2026'
       },
       {
         degree: 'Higher Secondary - Science (Physics, Chemistry and Mathematics)',
