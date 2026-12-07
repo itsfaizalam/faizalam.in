@@ -310,16 +310,24 @@
     drawSectionHeading('Professional Experience');
     for (var eIdx = 0; eIdx < data.experience.length; eIdx++) {
       var exp = data.experience[eIdx];
-      ensureSpace(32);
-      drawRichInlineSegments(
-        [
-          { text: exp.role + ' - ' + exp.company + '   ', bold: true, rgb: '0.06 0.09 0.16' },
-          { text: '(' + exp.meta + ')', bold: false, rgb: '0.32 0.37 0.45' }
-        ],
-        9.0,
-        0,
-        11.5
-      );
+      ensureSpace(34);
+      var roleTitle = exp.role + ' - ' + exp.company;
+      var roleMeta = '(' + exp.meta + ')';
+      var combinedWidth = measureText(roleTitle + '   ', 9.0, true) + measureText(roleMeta, 9.0, false);
+      if (combinedWidth <= maxWidth) {
+        drawRichInlineSegments(
+          [
+            { text: roleTitle + '   ', bold: true, rgb: '0.06 0.09 0.16' },
+            { text: roleMeta, bold: false, rgb: '0.32 0.37 0.45' }
+          ],
+          9.0,
+          0,
+          11.5
+        );
+      } else {
+        drawParagraph(roleTitle, 'F2', 9.0, 0, 11.2, '0.06 0.09 0.16');
+        drawParagraph(exp.meta, 'F1', 8.4, 0, 10.8, '0.32 0.37 0.45');
+      }
       for (var bIdx = 0; bIdx < exp.bullets.length; bIdx++) {
         drawBullet(exp.bullets[bIdx], 8.6, 10.9);
       }

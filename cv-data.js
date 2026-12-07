@@ -29,7 +29,7 @@
       },
       {
         category: 'Programming',
-        items: 'PHP, Core PHP, HTML5, CSS3, JavaScript, jQuery, Bootstrap, MySQL, React.js (Currently Learning)'
+        items: 'PHP, Core PHP, HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript, jQuery, MySQL, React.js (Currently Learning)'
       },
       {
         category: 'E-commerce',
@@ -66,6 +66,15 @@
           'Implemented website performance optimization, technical SEO, and on-page SEO improvements informed by Google Analytics reviews.',
           'Developed and customized Shopify stores, including product listings, category structures, and payment integrations.',
           'Provisioned and managed cloud instances on Google Cloud Platform and AWS, supporting application hosting and troubleshooting.'
+        ]
+      },
+      {
+        role: 'Web Developer | DevOps Engineer',
+        company: 'Intellivon (Full-time)',
+        meta: 'Middletown, Delaware, United States - Remote | April 2025 - Present',
+        bullets: [
+          'Developed and maintained web pages and front-end interfaces using WordPress, HTML5, CSS3, JavaScript, Tailwind CSS, and Bootstrap.',
+          'Set up and managed Google Cloud Platform (GCP) instances and Cloudflare configuration for application hosting and deployment.'
         ]
       },
       {
