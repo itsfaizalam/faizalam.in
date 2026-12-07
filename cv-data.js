@@ -55,8 +55,8 @@
     experience: [
       {
         role: 'Web Developer',
-        company: 'Idea Usher',
-        meta: 'Remote | September 2019 - Present',
+        company: 'Idea Usher (Full-time)',
+        meta: 'Remote - SCF 98, Phase 11, Sector-67, Mohali, India | September 2019 - Present',
         bullets: [
           'Developed and maintained responsive WordPress websites using PHP, HTML5, CSS3, JavaScript, and jQuery.',
           'Designed and built custom WordPress themes, child themes, and plugins using hooks, actions, filters, custom post types, and custom taxonomies.',
@@ -71,7 +71,7 @@
       {
         role: 'Web Developer | DevOps Engineer',
         company: 'Intellivon (Full-time)',
-        meta: 'Middletown, Delaware, United States - Remote | April 2025 - Present',
+        meta: 'Remote - Middletown, Delaware, United States | April 2025 - Present',
         bullets: [
           'Developed and maintained web pages and front-end interfaces using WordPress, HTML5, CSS3, JavaScript, Tailwind CSS, and Bootstrap.',
           'Set up and managed Google Cloud Platform (GCP) instances and Cloudflare configuration for application hosting and deployment.'
