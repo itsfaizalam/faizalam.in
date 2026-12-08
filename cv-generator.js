@@ -256,8 +256,8 @@
     ensureSpace(64);
     addTextCmd(data.header.name, 'F2', 16, marginX, cursorY, '0.05 0.08 0.15');
     cursorY -= 15;
-    addTextCmd(data.header.headline, 'F2', 9.5, marginX, cursorY, '0.04 0.36 0.60');
-    cursorY -= 13;
+    drawParagraph(data.header.headline, 'F2', 9.2, 0, 12.5, '0.04 0.36 0.60');
+    cursorY -= 1;
 
     drawRichInlineSegments(
       [

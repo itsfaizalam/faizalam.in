@@ -9,7 +9,7 @@
     fileBaseName: 'Faiz_Alam_Senior_WordPress_Developer_CV',
     header: {
       name: 'FAIZ ALAM',
-      headline: 'Senior WordPress & Full-Stack Developer | Cloud & DevOps Enthusiast',
+      headline: 'Senior WordPress Developer | Frontend & Full-Stack Development | Cloud & DevOps',
       location: 'Kolkata, West Bengal, India',
       email: 'alam.faiz3@gmail.com',
       phone: '+91 9883221029',
@@ -18,8 +18,8 @@
       github: 'https://github.com/itsfaizalam'
     },
     summary: [
-      'Web Developer with 7+ years of experience specializing in WordPress development, PHP programming, WooCommerce, Shopify, and custom website development. Experienced in developing custom WordPress themes and plugins, dynamic websites, e-commerce solutions, API integrations, website migrations, performance optimization, technical SEO, database management, troubleshooting, and website maintenance.',
-      'Also have hands-on experience with Linux server administration, cloud infrastructure, Docker, Nginx, Cloudflare, and AI-assisted development tools. Currently pursuing an MCA from Chandigarh University.'
+      'Senior WordPress Developer with 7+ years of professional experience building custom WordPress themes and plugins, scalable websites, and high-converting WooCommerce and Shopify stores. Skilled in PHP, JavaScript, frontend development, third-party API integrations, technical SEO, and website performance optimization, with hands-on experience in cloud infrastructure, Linux, Docker, AWS, and DevOps practices. Also experienced in developing personal full-stack projects using modern web technologies.',
+      'Currently pursuing an MCA from Chandigarh University.'
     ],
     skills: [
       {
