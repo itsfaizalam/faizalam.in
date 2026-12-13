@@ -30,8 +30,7 @@
       .replace(/[\u2013\u2014]/g, '-')
       .replace(/[\u2018\u2019]/g, "'")
       .replace(/[\u201C\u201D]/g, '"')
-      .replace(/\u2022/g, '*')
-      .replace(/[^\x20-\x7E]/g, '-');
+      .replace(/[^\x20-\x7E\u2022]/g, '-');
   }
 
   function escapeXml(str) {
@@ -81,11 +80,13 @@
       return sanitizeAscii(str)
         .replace(/\\/g, '\\\\')
         .replace(/\(/g, '\\(')
-        .replace(/\)/g, '\\)');
+        .replace(/\)/g, '\\)')
+        .replace(/\u2022/g, '\\225');
     }
 
     function charWidthFactor(ch, isBold) {
-      if (ch === ' ') return isBold ? 0.28 : 0.28;
+      if (ch === ' ') return 0.28;
+      if (ch === '\u2022') return 0.36;
       if ('iIljtfr.,;:\'|!()[]'.indexOf(ch) !== -1) return isBold ? 0.30 : 0.28;
       if ('mwMWOQGD@#%&'.indexOf(ch) !== -1) return isBold ? 0.80 : 0.74;
       if (ch >= 'A' && ch <= 'Z') return isBold ? 0.67 : 0.63;

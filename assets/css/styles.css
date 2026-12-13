@@ -1277,7 +1277,7 @@ a.contact-value:hover {
   }
 }
 
-/* Print / Save as PDF Resume Styling */
+/* Print / Save as PDF CV Styling */
 @media print {
   :root,
   [data-theme="dark"] {

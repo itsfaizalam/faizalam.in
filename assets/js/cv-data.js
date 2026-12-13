@@ -2,14 +2,14 @@
   'use strict';
 
   /**
-   * Single structured source of truth for Faiz Alam's ATS-friendly Senior WordPress Developer CV.
+   * Single structured source of truth for Faiz Alam's ATS-friendly CV.
    * Consumed by cv-generator.js for both PDF and DOCX generation.
    */
   global.FAIZ_CV_DATA = {
-    fileBaseName: 'Faiz_Alam_Senior_WordPress_Developer_CV',
+    fileBaseName: 'Faiz_Alam_Senior_Web_Developer_CV',
     header: {
       name: 'FAIZ ALAM',
-      headline: 'Senior WordPress Developer | Frontend & Full-Stack Development | Cloud & DevOps',
+      headline: 'Senior Web Developer \u2022 Full-Stack Development \u2022 AI-Assisted Development \u2022 Cloud & Security \u2022 DevOps',
       location: 'Kolkata, West Bengal, India',
       email: 'alam.faiz3@gmail.com',
       phone: '+91 9883221029',
@@ -18,14 +18,14 @@
       github: 'https://github.com/itsfaizalam'
     },
     summary: [
-      'Senior WordPress Developer with 7+ years of professional experience building custom WordPress themes and plugins, scalable websites, and high-converting WooCommerce and Shopify stores. Skilled in PHP, JavaScript, frontend development, third-party API integrations, technical SEO, and website performance optimization, with hands-on experience in cloud infrastructure, Linux, Docker, AWS, and DevOps practices. Also experienced in developing personal full-stack projects using modern web technologies.',
+      'Senior Web Developer with 7+ years of professional experience building custom WordPress themes and plugins, scalable websites, and high-converting WooCommerce and Shopify stores. Skilled in PHP, JavaScript, frontend development, third-party API integrations, technical SEO, and website performance optimization, with hands-on experience in cloud infrastructure, Linux, Docker, AWS, and DevOps practices. Also experienced in developing personal full-stack projects using modern web technologies, alongside AI-Assisted Development and AI vibe coding workflows for rapid prototyping and delivery.',
       'Currently pursuing an MCA from Chandigarh University.'
     ],
     skills: [
       {
-        category: 'WordPress Development',
+        category: 'WordPress & CMS Development',
         items:
-          'WordPress, Custom Theme Development, Custom Plugin Development, Child Themes, WordPress Hooks, Actions and Filters, Custom Post Types, Custom Taxonomies, WordPress REST API, Website Migration, Website Maintenance, Performance Optimization, Elementor'
+          'WordPress, Shopify, Custom Theme Development, Custom Plugin Development, Child Themes, WordPress Hooks, Actions and Filters, Custom Post Types, Custom Taxonomies, WordPress REST API, Website Migration, Website Maintenance, Performance Optimization, Elementor'
       },
       {
         category: 'Programming',
@@ -135,32 +135,14 @@
         tech: 'WordPress, Google Cloud Platform, Cloudflare'
       },
       {
-        name: 'PGI Hematology',
-        url: 'https://pgihematology.com',
-        description: "Designed and developed a professional WordPress website for a healthcare organization.",
+        name: 'VeeLive NFTs',
+        url: 'https://veelive.net/nfts/',
+        description: 'Website built with WordPress.',
         tech: 'WordPress'
-      },
-      {
-        name: 'Shrisa Clothing',
-        url: 'https://shrisa.in/',
-        description: 'E-commerce clothing store built and customized with Shopify.',
-        tech: 'Shopify'
       },
       {
         name: 'Samrat Forgings',
-        url: 'https://samratforgings.com',
-        description: 'Business website built with WordPress.',
-        tech: 'WordPress'
-      },
-      {
-        name: 'PowerTech 4 Electricals',
-        url: 'https://powertech4electricals.com/',
-        description: 'Business website built with WordPress.',
-        tech: 'WordPress'
-      },
-      {
-        name: 'Shantam Filter',
-        url: 'https://shantamfilter.com/',
+        url: 'https://samratforgings.com/',
         description: 'Business website built with WordPress.',
         tech: 'WordPress'
       },
@@ -169,6 +151,12 @@
         url: 'https://mvm2go.com/',
         description: 'Website built with WordPress using a customized theme.',
         tech: 'WordPress, Customized Theme'
+      },
+      {
+        name: 'PGI Hematology',
+        url: 'https://pgihematology.com',
+        description: 'Designed and developed a professional WordPress website for a healthcare organization.',
+        tech: 'WordPress'
       },
       {
         name: 'YogTrack',
@@ -193,6 +181,24 @@
         url: 'https://kamelion.co/',
         description: 'Website built with WordPress using a customized theme.',
         tech: 'WordPress, Customized Theme'
+      },
+      {
+        name: 'PowerTech 4 Electricals',
+        url: 'https://powertech4electricals.com/',
+        description: 'Business website built with WordPress.',
+        tech: 'WordPress'
+      },
+      {
+        name: 'Shrisa Clothing',
+        url: 'https://shrisa.in/',
+        description: 'E-commerce clothing store built and customized with Shopify.',
+        tech: 'Shopify'
+      },
+      {
+        name: 'Shantam Filter',
+        url: 'https://shantamfilter.com/',
+        description: 'Business website built with WordPress.',
+        tech: 'WordPress'
       }
     ],
     projects: [

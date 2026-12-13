@@ -190,6 +190,19 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
+  // Back to Top smooth scroll fix (avoids sticky header anchor trap)
+  document.querySelectorAll('a[href="#top"]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      setMenuOpen(false);
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({
+        top: 0,
+        behavior: reduceMotion ? 'auto' : 'smooth'
+      });
+    });
+  });
+
   // Profile Photo Fallback
   document.querySelectorAll('.profile-photo').forEach(function (img) {
     img.addEventListener('error', function () {
@@ -210,10 +223,10 @@
         return;
       }
 
-      if (format === 'pdf') {
+      if (format === 'pdf' || format === 'cv-pdf') {
         generator.downloadPdf();
         showToast('Downloading ATS CV (.pdf)...');
-      } else if (format === 'docx' || format === 'doc') {
+      } else if (format === 'docx' || format === 'cv-docx' || format === 'doc') {
         generator.downloadDocx();
         showToast('Downloading ATS CV (.docx)...');
       }
