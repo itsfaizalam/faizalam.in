@@ -71,7 +71,7 @@
         role: 'Web Developer | DevOps Engineer',
         company: 'Intellivon',
         badge: 'Concurrent Project Engagement',
-        meta: 'Remote - Middletown, Delaware, United States | April 2025 - Present',
+        meta: 'Remote - Middletown, Delaware, United States | April 2025 - June 2026',
         note: 'Separately registered entity. Additional project engagement undertaken concurrently alongside ongoing primary full-time employment with Idea Usher.',
         bullets: [
           'Developed and maintained web pages and frontend interfaces using WordPress, HTML5, CSS3, JavaScript, Tailwind CSS, and Bootstrap.',
