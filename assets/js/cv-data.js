@@ -29,7 +29,7 @@
       },
       {
         category: 'Programming',
-        items: 'HTML5, CSS3, JavaScript, PHP, Core PHP, Tailwind CSS, Bootstrap, jQuery, MySQL, React.js (Currently Learning)'
+        items: 'HTML5, CSS3, JavaScript, PHP, Core PHP, Tailwind CSS, Bootstrap, jQuery, MySQL, Vite, React.js (Currently Learning)'
       },
       {
         category: 'E-commerce',
@@ -41,7 +41,7 @@
       },
       {
         category: 'Cloud and DevOps',
-        items: 'Ubuntu Linux, Docker, Docker Compose, Nginx, AWS, Google Cloud Platform, Cloudflare, Ansible (Basic), Git and GitHub'
+        items: 'Ubuntu Linux, Docker, Docker Compose, Nginx, AWS, Google Cloud Platform, Cloudflare, Vercel, Ansible (Basic), Git and GitHub'
       },
       {
         category: 'AI-Assisted Development',
