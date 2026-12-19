@@ -29,7 +29,7 @@
       },
       {
         category: 'Programming',
-        items: 'PHP, Core PHP, HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript, jQuery, MySQL, React.js (Currently Learning)'
+        items: 'HTML5, CSS3, JavaScript, PHP, Core PHP, Tailwind CSS, Bootstrap, jQuery, MySQL, React.js (Currently Learning)'
       },
       {
         category: 'E-commerce',
@@ -59,7 +59,7 @@
         badge: 'Primary Employer - Full-time',
         meta: 'Remote - Mohali, India | September 2019 - Present',
         bullets: [
-          'Developed and maintained responsive WordPress websites using PHP, HTML, CSS, JavaScript, and jQuery.',
+          'Developed and maintained responsive WordPress websites using HTML, CSS, JavaScript, PHP, and jQuery.',
           'Designed custom WordPress themes, child themes, plugins, custom post types, taxonomies, and dynamic content workflows.',
           'Built and maintained WooCommerce and Shopify e-commerce platforms with payment gateway and third-party API integrations.',
           'Resolved plugin conflicts, database errors, and performance issues.',
