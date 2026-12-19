@@ -54,27 +54,29 @@
     ],
     experience: [
       {
-        role: 'Web Developer',
-        company: 'Idea Usher (Full-time)',
-        meta: 'Remote - SCF 98, Phase 11, Sector-67, Mohali, India | September 2019 - Present',
+        role: 'Web Developer | WordPress & Cloud Technologies',
+        company: 'Idea Usher',
+        badge: 'Primary Employer - Full-time',
+        meta: 'Remote - Mohali, India | September 2019 - Present',
         bullets: [
-          'Developed and maintained responsive WordPress websites using PHP, HTML5, CSS3, JavaScript, and jQuery.',
-          'Designed and built custom WordPress themes, child themes, and plugins using hooks, actions, filters, custom post types, and custom taxonomies.',
-          'Developed and maintained WooCommerce-powered e-commerce websites, customizing product catalogs, checkout flows, and store functionality.',
-          'Integrated third-party REST APIs, payment gateways, and authentication services across client web applications.',
-          'Troubleshot WordPress issues, plugin conflicts, and database errors while executing core, theme, and plugin upgrades, website migrations, and hosting transitions.',
-          'Implemented website performance optimization, technical SEO, and on-page SEO improvements informed by Google Analytics reviews.',
-          'Developed and customized Shopify stores, including product listings, category structures, and payment integrations.',
-          'Provisioned and managed cloud instances on Google Cloud Platform and AWS, supporting application hosting and troubleshooting.'
+          'Developed and maintained responsive WordPress websites using PHP, HTML, CSS, JavaScript, and jQuery.',
+          'Designed custom WordPress themes, child themes, plugins, custom post types, taxonomies, and dynamic content workflows.',
+          'Built and maintained WooCommerce and Shopify e-commerce platforms with payment gateway and third-party API integrations.',
+          'Resolved plugin conflicts, database errors, and performance issues.',
+          'Managed website migrations, hosting transitions, technical SEO, and performance optimization.',
+          'Created and managed cloud instances on Google Cloud Platform and AWS, supporting application hosting and troubleshooting.'
         ]
       },
       {
         role: 'Web Developer | DevOps Engineer',
-        company: 'Intellivon (Full-time)',
+        company: 'Intellivon',
+        badge: 'Concurrent Project Engagement',
         meta: 'Remote - Middletown, Delaware, United States | April 2025 - Present',
+        note: 'Separately registered entity. Additional project engagement undertaken concurrently alongside ongoing primary full-time employment with Idea Usher.',
         bullets: [
-          'Developed and maintained web pages and front-end interfaces using WordPress, HTML5, CSS3, JavaScript, Tailwind CSS, and Bootstrap.',
-          'Set up and managed Google Cloud Platform (GCP) instances and Cloudflare configuration for application hosting and deployment.'
+          'Developed and maintained web pages and frontend interfaces using WordPress, HTML5, CSS3, JavaScript, Tailwind CSS, and Bootstrap.',
+          'Contributed to AI-focused technology projects and web application development.',
+          'Worked on application hosting, cloud infrastructure, and deployment-related tasks.'
         ]
       },
       {

@@ -311,23 +311,32 @@
     drawSectionHeading('Professional Experience');
     for (var eIdx = 0; eIdx < data.experience.length; eIdx++) {
       var exp = data.experience[eIdx];
-      ensureSpace(34);
-      var roleTitle = exp.role + ' - ' + exp.company;
+      ensureSpace(exp.note ? 48 : 34);
+      var roleTitle = exp.role + ' - ' + exp.company + (exp.badge ? ' (' + exp.badge + ')' : '');
       var roleMeta = '(' + exp.meta + ')';
-      var combinedWidth = measureText(roleTitle + '   ', 9.0, true) + measureText(roleMeta, 9.0, false);
-      if (combinedWidth <= maxWidth) {
-        drawRichInlineSegments(
-          [
-            { text: roleTitle + '   ', bold: true, rgb: '0.06 0.09 0.16' },
-            { text: roleMeta, bold: false, rgb: '0.32 0.37 0.45' }
-          ],
-          9.0,
-          0,
-          11.5
-        );
-      } else {
+      if (exp.badge) {
         drawParagraph(roleTitle, 'F2', 9.0, 0, 11.2, '0.06 0.09 0.16');
         drawParagraph(exp.meta, 'F1', 8.4, 0, 10.8, '0.32 0.37 0.45');
+      } else {
+        var combinedWidth = measureText(roleTitle + '   ', 9.0, true) + measureText(roleMeta, 9.0, false);
+        if (combinedWidth <= maxWidth) {
+          drawRichInlineSegments(
+            [
+              { text: roleTitle + '   ', bold: true, rgb: '0.06 0.09 0.16' },
+              { text: roleMeta, bold: false, rgb: '0.32 0.37 0.45' }
+            ],
+            9.0,
+            0,
+            11.5
+          );
+        } else {
+          drawParagraph(roleTitle, 'F2', 9.0, 0, 11.2, '0.06 0.09 0.16');
+          drawParagraph(exp.meta, 'F1', 8.4, 0, 10.8, '0.32 0.37 0.45');
+        }
+      }
+      if (exp.note) {
+        drawParagraph(exp.note, 'F1', 8.2, 0, 10.4, '0.32 0.37 0.45');
+        cursorY -= 1.2;
       }
       for (var bIdx = 0; bIdx < exp.bullets.length; bIdx++) {
         drawBullet(exp.bullets[bIdx], 8.6, 10.9);
@@ -710,13 +719,30 @@
     body.push(wSectionHeading('Professional Experience'));
     for (var e = 0; e < data.experience.length; e++) {
       var exp = data.experience[e];
-      body.push(
-        wParagraph(
-          wRun(exp.role + ' - ' + exp.company, { bold: true }) +
-            wRun(' (' + exp.meta + ')', { color: '475569' }),
-          'RoleHeading'
-        )
-      );
+      if (exp.badge) {
+        body.push(
+          wParagraph(
+            wRun(exp.role + ' - ' + exp.company + ' (' + exp.badge + ')', { bold: true }),
+            'RoleHeading'
+          )
+        );
+        body.push(
+          wParagraph(wRun(exp.meta, { color: '475569' }), 'CompactLine', '<w:keepNext/>')
+        );
+      } else {
+        body.push(
+          wParagraph(
+            wRun(exp.role + ' - ' + exp.company, { bold: true }) +
+              wRun(' (' + exp.meta + ')', { color: '475569' }),
+            'RoleHeading'
+          )
+        );
+      }
+      if (exp.note) {
+        body.push(
+          wParagraph(wRun(exp.note, { color: '475569', size: 17 }), 'CompactLine', '<w:keepNext/>')
+        );
+      }
       for (var b = 0; b < exp.bullets.length; b++) {
         body.push(wBullet(exp.bullets[b]));
       }

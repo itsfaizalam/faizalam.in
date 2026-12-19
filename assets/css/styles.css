@@ -760,13 +760,60 @@ button, input, textarea {
   padding: 24px 26px;
 }
 
+.timeline-item--primary .timeline-card {
+  border-color: rgba(2, 132, 199, 0.28);
+}
+
+[data-theme="dark"] .timeline-item--primary .timeline-card {
+  border-color: rgba(56, 189, 248, 0.26);
+}
+
+.timeline-item--concurrent {
+  margin-left: 28px;
+  margin-top: -8px;
+}
+
+.timeline-item--concurrent::before {
+  content: "";
+  position: absolute;
+  left: -48px;
+  top: -22px;
+  width: 21px;
+  height: 53.5px;
+  border-left: 1.5px solid var(--border-strong);
+  border-bottom: 1.5px solid var(--border-strong);
+  border-bottom-left-radius: 10px;
+  pointer-events: none;
+}
+
+.timeline-item--concurrent .timeline-card {
+  padding: 20px 22px;
+  background: rgba(15, 23, 42, 0.02);
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+[data-theme="dark"] .timeline-item--concurrent .timeline-card {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.timeline-item--concurrent .timeline-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
 .timeline-head {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 12px;
+  gap: 12px 16px;
   margin-bottom: 14px;
+}
+
+.timeline-title-group {
+  flex: 1 1 320px;
+  min-width: 0;
 }
 
 .timeline-head h3 {
@@ -780,6 +827,19 @@ button, input, textarea {
   color: var(--accent);
 }
 
+.company-sep {
+  margin-inline: 2px;
+  opacity: 0.65;
+}
+
+.timeline-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
 .period-badge {
   font-family: var(--font-mono);
   font-size: 0.8rem;
@@ -789,6 +849,35 @@ button, input, textarea {
   border: 1px solid var(--border);
   color: var(--text-secondary);
   white-space: nowrap;
+}
+
+.engagement-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .engagement-badge {
+  border-color: rgba(56, 189, 248, 0.28);
+}
+
+.engagement-note {
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 9px 13px;
+  margin: 0 0 14px;
 }
 
 .bullet-list {
@@ -1274,6 +1363,46 @@ a.contact-value:hover {
 
   .contact-wrapper {
     padding: 24px;
+  }
+
+  .timeline {
+    padding-left: 22px;
+  }
+
+  .timeline-marker {
+    left: -21px;
+  }
+
+  .timeline-card {
+    padding: 20px;
+  }
+
+  .timeline-item--concurrent {
+    margin-left: 20px;
+    margin-top: -6px;
+  }
+
+  .timeline-item--concurrent::before {
+    left: -34px;
+    top: -20px;
+    width: 13px;
+    height: 51.5px;
+  }
+
+  .timeline-item--concurrent .timeline-card {
+    padding: 18px;
+  }
+
+  .timeline-meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+  }
+
+  .period-badge,
+  .engagement-badge {
+    white-space: normal;
   }
 }
 
